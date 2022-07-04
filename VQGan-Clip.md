@@ -1,0 +1,1 @@
+Imagine seems to prefer simple prompts. One or two words. It makes psychedelic images, not realistic ones.
