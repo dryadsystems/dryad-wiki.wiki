@@ -1,0 +1,1 @@
+Dalle seems to prefer prompts that are long and descriptive. Like you're commissioning an artist.
